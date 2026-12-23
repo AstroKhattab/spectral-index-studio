@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, you must cite it with the author's name and ORCID iD, as the licence requires."
+type: software
+title: "Spectral Index Studio"
+abstract: "Spectral index fitting for one radio source or for millions: eight spectral models, honest errors, missing readings handled per source, and publication figures drawn in Python."
+version: 1.0.0
+date-released: 2026-12-23
+authors:
+  - family-names: Khattab
+    given-names: "Omar K."
+    orcid: "https://orcid.org/0009-0003-9157-7904"
+repository-code: "https://github.com/AstroKhattab/spectral-index-studio"
+url: "https://github.com/AstroKhattab/spectral-index-studio"
+keywords:
+  - radio astronomy
+  - spectral index
+  - spectral energy distribution
+  - synchrotron
+  - catalogues
