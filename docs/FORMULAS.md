@@ -14,16 +14,16 @@ For free-free opacity, $\tau = (\nu/\nu_t)^{-2.1}$.
 
 | Model | Flux density $S_\nu$ | Free | Below the turnover | Above it | Source |
 |---|---|---|---|---|---|
-| Power law | $S_0\,(\nu/\nu_0)^{\alpha}$ | 2 | $\alpha$ | $\alpha$ | C17, Eq. 1 |
-| Curved power law | $S_0\,(\nu/\nu_0)^{\alpha}\,e^{q\ln^2(\nu/\nu_0)}$ | 3 | | | C17, Eq. 2 |
-| Free-free emission | $A\,(\nu/\nu_t)^{2}\,(1-e^{-\tau})$ | 2 | $+2$ | $-0.1$ | CR16, ch. 4 |
-| Behind a free-free screen | $S_0\,(\nu/\nu_0)^{\alpha}\,e^{-\tau}$ | 3 | exponential | $\alpha$ | C15, Eq. 5 |
-| Internal free-free absorption | $S_0\,(\nu/\nu_0)^{\alpha}\,(1-e^{-\tau})/\tau$ | 3 | $\alpha+2.1$ | $\alpha$ | C15, Eq. 7 |
-| Synchrotron self-absorption | $S_0\,(\nu/\nu_0)^{\alpha}\,(1-e^{-\tau})/\tau,\ \ \tau=(\nu/\nu_t)^{\alpha-2.5}$ | 3 | $+2.5$ | $\alpha$ | C15, Eq. 9 |
+| Power law | $S_0(\nu/\nu_0)^{\alpha}$ | 2 | $\alpha$ | $\alpha$ | C17, Eq. 1 |
+| Curved power law | $S_0(\nu/\nu_0)^{\alpha}e^{q\ln^2(\nu/\nu_0)}$ | 3 | | | C17, Eq. 2 |
+| Free-free emission | $A(\nu/\nu_t)^{2}(1-e^{-\tau})$ | 2 | $+2$ | $-0.1$ | CR16, ch. 4 |
+| Behind a free-free screen | $S_0(\nu/\nu_0)^{\alpha}e^{-\tau}$ | 3 | exponential | $\alpha$ | C15, Eq. 5 |
+| Internal free-free absorption | $S_0(\nu/\nu_0)^{\alpha}(1-e^{-\tau})/\tau$ | 3 | $\alpha+2.1$ | $\alpha$ | C15, Eq. 7 |
+| Synchrotron self-absorption | $S_0(\nu/\nu_0)^{\alpha}(1-e^{-\tau})/\tau,\quad \tau=(\nu/\nu_t)^{\alpha-2.5}$ | 3 | $+2.5$ | $\alpha$ | C15, Eq. 9 |
 | Synchrotron + thermal | $S_{syn}(\nu/\nu_0)^{\alpha} + S_{th}(\nu/\nu_0)^{-0.1}$ | 3 | | | C92 |
-| Exponential cut-off | $S_0\,(\nu/\nu_0)^{\alpha}\,e^{-\nu/\nu_b}$ | 3 | $\alpha$ | exponential | C15, exponential break |
+| Exponential cut-off | $S_0(\nu/\nu_0)^{\alpha}e^{-\nu/\nu_b}$ | 3 | $\alpha$ | exponential | C15, exponential break |
 
-For the curved power law, the peak is at $\nu_p = \nu_0\,e^{-\alpha/2q}$ when $q<0$, and the slope at $\nu$ is $\alpha + 2q\ln(\nu/\nu_0)$.
+For the curved power law, the peak is at $\nu_p = \nu_0e^{-\alpha/2q}$ when $q<0$, and the slope at $\nu$ is $\alpha + 2q\ln(\nu/\nu_0)$.
 $\alpha$ is therefore the slope *at the reference frequency*.
 
 Amplitudes and turnover frequencies are fitted as logarithms, so they cannot become negative.
@@ -72,7 +72,7 @@ Parameter errors are $1\sigma$, from the covariance matrix $(J^T W J)^{-1}$. Thr
 | Scaled | The covariance is multiplied by $\chi^2/\mathrm{dof}$ |
 | Inflate only | The same, but only when $\chi^2/\mathrm{dof} > 1$ |
 
-A calibration error in percent can be added in quadrature: $\sigma^2 = \sigma_{fit}^2 + (c\,S)^2$.
+A calibration error in percent can be added in quadrature: $\sigma^2 = \sigma_{fit}^2 + (cS)^2$.
 The shaded band is the $1\sigma$ error of the curve, from the full covariance matrix.
 
 ## 4. Readings that are missing
