@@ -18,7 +18,12 @@ Eight spectral models. Honest errors. Missing readings handled. Every figure dra
 
 ## Start
 
-It runs on your own computer, in your browser. Your data is not uploaded anywhere.
+It runs on your own computer. Your data is not uploaded anywhere.
+
+**On a Mac:** [**download the app**](https://ozmosoft.com/downloads/spectral-index-studio/SpectralIndexStudio-1.0.1-arm64.dmg) (155 MB, Apple silicon, macOS 13 or newer).
+Drag it to Applications and open it. Python is inside, so there is nothing else to install.
+
+**On Windows, Linux or any other computer**, it opens in your browser. Pick one of the ways below.
 
 **With [uv](https://docs.astral.sh/uv/)**, one line:
 
@@ -182,7 +187,7 @@ The packages it is built on are listed in [CREDITS.md](CREDITS.md).
 ## Help and changes
 
 Found a problem? [Open an issue](https://github.com/AstroKhattab/spectral-index-studio/issues) with a few rows that show it.
-To work on the code: `pip install -e ".[dev]"`, then `pytest`.
+To work on the code: `pip install -e ".[dev]"`, then `pytest`. To build the Mac app: `mac/build.sh`.
 
 <p align="center"><br>Powered by<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/ozmosoft-white.png"><img src="docs/images/ozmosoft.png" width="150" alt="Ozmosoft"></picture></p>
