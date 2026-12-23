@@ -1,0 +1,14 @@
+Install Spectral Index Studio
+
+1. Drag Spectral Index Studio onto the Applications folder in this window.
+2. Open it from Applications or Launchpad.
+3. Press "Example", or open your own readings.
+
+It works without internet. Your data stays on this Mac.
+Needs a Mac with Apple silicon (M1 or newer) and macOS 13 or newer.
+
+Free to use. If you publish results or figures made with it, please cite:
+Omar K. Khattab (ORCID https://orcid.org/0009-0003-9157-7904), Spectral Index Studio,
+https://github.com/AstroKhattab/spectral-index-studio
+
+Powered by Ozmosoft

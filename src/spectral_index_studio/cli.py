@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import socket
 import sys
 import threading
@@ -31,6 +32,7 @@ def main(argv=None):
         p.add_argument("--port", type=int, default=8642)
         p.add_argument("--host", default="127.0.0.1", help="use 0.0.0.0 only inside a container or a trusted network")
         p.add_argument("--no-browser", action="store_true")
+        p.add_argument("--stop-with-stdin", action="store_true", help=argparse.SUPPRESS)       # used by the Mac app
     f = sub.add_parser("fit", help="fit a catalogue and save it with the new columns")
     f.add_argument("catalogue")
     f.add_argument("-o", "--output", required=True, help="csv, tsv, xlsx, fits, vot, ecsv or parquet")
@@ -50,6 +52,8 @@ def main(argv=None):
     port = free_port(x.host, x.port)
     url = f"http://127.0.0.1:{port}/"
     print(f"Spectral Index Studio {__version__} is running at {url}\nPress Ctrl+C to stop.", flush=True)
+    if x.stop_with_stdin:
+        threading.Thread(target=lambda: (sys.stdin.buffer.read(), os._exit(0)), daemon=True).start()
     if not x.no_browser:
         threading.Timer(1.0, webbrowser.open, (url,)).start()
     uvicorn.run(create_app(["*"] if x.host not in ("127.0.0.1", "localhost", "::1") else None), host=x.host, port=port, log_level="warning")

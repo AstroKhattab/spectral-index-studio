@@ -1,5 +1,10 @@
 # Changes
 
+## 1.0.1 (2026-12-23)
+
+- A Mac app: its own window and icon, with Python inside. Nothing to install.
+- The formulas on the documentation page are shown correctly.
+
 ## 1.0.0 (2026-12-23)
 
 First public version.

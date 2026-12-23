@@ -159,13 +159,13 @@ alpha, error = r.values()["alpha"]
 
 **The licence requires a citation.** If a paper, thesis, talk, figure or product uses this software, cite the author by name and ORCID iD:
 
-> Omar K. Khattab (ORCID [0009-0003-9157-7904](https://orcid.org/0009-0003-9157-7904)), *Spectral Index Studio*, version 1.0.0, https://github.com/AstroKhattab/spectral-index-studio
+> Omar K. Khattab (ORCID [0009-0003-9157-7904](https://orcid.org/0009-0003-9157-7904)), *Spectral Index Studio*, version 1.0.1, https://github.com/AstroKhattab/spectral-index-studio
 
 ```bibtex
 @software{khattab_spectral_index_studio,
   author  = {Khattab, Omar K.},
   title   = {Spectral Index Studio},
-  version = {1.0.0},
+  version = {1.0.1},
   year    = {2026},
   url     = {https://github.com/AstroKhattab/spectral-index-studio},
   note    = {ORCID: https://orcid.org/0009-0003-9157-7904}

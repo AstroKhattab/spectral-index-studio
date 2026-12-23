@@ -23,7 +23,6 @@ from starlette.applications import Starlette
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware import Middleware
 from starlette.middleware.base import BaseHTTPMiddleware
-from starlette.middleware.gzip import GZipMiddleware
 from starlette.responses import FileResponse, JSONResponse, Response
 from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
@@ -823,7 +822,7 @@ def create_app(hosts=None):
         Route(c + "/columns", api(numeric_columns)), Route(c + "/plot", api(plot), methods=P), Route(c + "/plot/download", api(plot_download), methods=P),
         Route(c + "/export", api(export), methods=P), Route(c + "/book", api(book), methods=P), Route(c + "/script", api(script), methods=P),
         Mount("/static", StaticFiles(directory=WEB)),
-    ], middleware=[Middleware(LocalOnly), Middleware(GZipMiddleware, minimum_size=2000)])
+    ], middleware=[Middleware(LocalOnly)])
     if hosts:
         app.state.hosts = set(hosts)
     return app

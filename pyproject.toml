@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "spectral-index-studio"
-version = "1.0.0"
+version = "1.0.1"
 description = "Spectral index fitting for one radio source or for millions, with publication figures drawn in Python"
 readme = "README.md"
 requires-python = ">=3.10"

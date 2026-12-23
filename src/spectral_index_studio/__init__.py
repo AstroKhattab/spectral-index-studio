@@ -2,7 +2,7 @@
 
 Author: Omar K. Khattab, ORCID https://orcid.org/0009-0003-9157-7904
 """
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 AUTHOR = "Omar K. Khattab"
 ORCID = "0009-0003-9157-7904"
 ORCID_URL = "https://orcid.org/" + ORCID

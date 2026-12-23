@@ -4,7 +4,8 @@ Spectral Index Studio is written by Omar K. Khattab
 ([ORCID 0009-0003-9157-7904](https://orcid.org/0009-0003-9157-7904)). Powered by Ozmosoft.
 
 No third-party source code is copied into this repository. It stands on these packages,
-installed separately, with thanks to their authors:
+installed separately, with thanks to their authors. The Mac app carries them, and Python itself
+(PSF licence), inside; every licence text is in its `site-packages` folder:
 
 | Package | Licence | Used for |
 |---|---|---|

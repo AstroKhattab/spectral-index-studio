@@ -3,7 +3,7 @@ message: "If you use this software, you must cite it with the author's name and 
 type: software
 title: "Spectral Index Studio"
 abstract: "Spectral index fitting for one radio source or for millions: eight spectral models, honest errors, missing readings handled per source, and publication figures drawn in Python."
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-23
 authors:
   - family-names: Khattab
